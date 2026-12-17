@@ -1,0 +1,196 @@
+body {
+    background-color: black;
+    background-position: center;
+    color: lightgreen;
+    margin: 20px;
+    font: larger;
+    font-family: sans-serif, serif;
+}
+.noto-serif {
+  font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.noto-sans {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+p {
+    color: lightgreen;
+    background-color: black;
+    font-size: larger;
+    padding: 30px;
+    max-width: auto;
+    margin: auto;
+    align-items: center;
+}
+pre {
+    color: lightgreen;
+    background-color: black;
+    font-size: larger;
+    border: 10px silver;
+    border-style: outset;
+    padding: 30px;
+    max-width: 750px;
+    margin: auto;
+    align-items: center;
+}
+h1 {
+    color: lightgreen;
+    background-color: black;
+    font-size: 350%;
+    font-family: Noto serif;
+    font-weight: bold;
+    text-align: center;
+    margin:auto;
+    max-width: auto;
+    border: 35px silver;
+    border-style: outset;
+    padding: 35px;
+}
+h2 {
+    color: seagreen;
+    background-color: black;
+    font-size: 250%;
+    font-family: Noto serif;
+    font-weight: bold;
+    text-align: center;
+    margin: auto;
+    max-width: auto;
+    border: 25px silver;
+    border-style: outset;
+    padding: 35px;
+}
+h3 {
+    color: orange;
+    background-color: black;
+    font-size: 150%;
+    font-family: Noto serif;
+    font-weight: bold;
+    text-align: center;
+    border: 10px silver;
+    border-style: outset;
+    padding: 30px;
+    max-width: auto;
+    margin:auto;
+}
+h4 {
+    color: orange;
+    background-color: black;
+    font-family: Noto serif;
+    font-weight: bold;
+    text-align: center;
+    border: 10px silver;
+    border-style: outset;
+    padding: 10px;
+    max-width: auto;
+    margin:auto;
+}
+h5 {
+    color: orange;
+    background-color: black;
+    font-family: Noto serif;
+    font-weight: bold;
+    text-align: center;
+    border: 1px silver;
+    border-style: outset;
+    padding: 10px;
+    max-width: auto;
+    margin:auto;
+}
+h6 {
+    text-align: center;
+    margin:auto;
+}
+button {
+  background-color: silver;
+  border: 5px;
+  border-style: outset;
+  border-color: silver;
+  color: black;
+  padding: 10px 22px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bolder;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+a {
+    color: darkgreen;
+}
+a :hover {
+    color: goldenrod;
+}
+a :active {
+    color: lightgreen
+}
+hr {
+    color: black;
+    size: 10px;
+}
+img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+ul {
+    color: lightgreen;
+    list-style:none;
+    background-color: black;
+    font-size: larger;
+    border: 10px silver;
+    border-style: outset;
+    padding: 30px;
+    max-width: auto;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+}
+ul li{
+    margin: 15px;
+}
+ol {
+    color: lightgreen;
+    list-style: decimal;
+    background-color: black;
+    font-size: larger;
+    border: 10px silver;
+    border-style: outset;
+    padding: 30px;
+    max-width: auto;
+    margin: auto;
+    align-items: left;
+}
+ol li {
+    background-color: black;
+    text-align: left;
+    margin: 15px;
+}
+table {
+    background-color: black;
+    color: lightgreen;
+    font-size: larger;
+    border: 10px;
+    border-color: silver;
+    border-style: outset;
+    padding: 30px;
+    margin: auto;
+    max-width: auto;
+    text-align: left;
+}
+td {
+  text-align: left;
+  padding: 10px;
+}
+th {
+  text-align: center;
+  padding: 10px;
+}
